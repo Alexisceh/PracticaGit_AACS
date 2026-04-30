@@ -1,2 +1,3 @@
-Realizamos la practica git repositorio donde agregamos dos archivos ala rama que se llama maestro 
-y el la rama que se llama respaldo 
+Realizamos la practica del repositorio........... agregando 2 archivos a la rama principal los cuales
+corresponde a las aplicaciónes de estructuras condicionales y ciclicas 
+tambiem agregamos dos archivos en la rama respaldo.
